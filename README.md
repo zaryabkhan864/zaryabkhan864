@@ -19,7 +19,7 @@ Currently learning: Angular, RxJS, and unit testing with Jasmine and Karma.
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/zaryabkhan864/NeuroStack-AI/main/docs/clean-my-computer.png" alt="NeuroStack AI screenshot" width="100%" /><br />
+<img src="https://raw.githubusercontent.com/zaryabkhan864/NeuroStack-AI/main/docs/cover.jpg" alt="NeuroStack AI screenshot" width="100%" /><br />
 <b>NeuroStack AI</b> · <a href="https://github.com/zaryabkhan864/NeuroStack-AI">code</a><br />
 <sub>Next.js · Redux Toolkit · Node.js · OpenAI</sub><br />
 PC cleaner you talk to: “clean my computer” removes temp files and junk, “find duplicate files” moves copies to the Recycle Bin after you confirm.
@@ -76,7 +76,3 @@ Marketplace landing page with a draggable auction carousel and scroll animations
 </table>
 
 More in my [portfolio](https://portfolio-zaryabkhan864s-projects.vercel.app/#projects).
-
-### Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zaryabkhan864&theme=github-compact&bg_color=0D1117&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution graph" />
